@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lift-dlm"
+version = "0.2.0"
+description = "Lag Interaction Framework for Testing (LIFT): tests of distributed-lag interaction in case-crossover studies"
+readme = "README.md"
+authors = [
+    { name = "Samyam Aryal" },
+    { name = "Menglu Liang", email = "mliang23@umd.edu" },
+    { name = "Rida Javed", email = "ridajaved25@gmail.com" },
+    { name = "Huang Lin" },
+    { name = "Amir Sapkota" },
+]
+maintainers = [
+    { name = "Rida Javed", email = "ridajaved25@gmail.com" },
+    { name = "Menglu Liang", email = "mliang23@umd.edu" },
+]
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+keywords = ["case-crossover", "distributed lag", "effect modification", "interaction", "environmental epidemiology"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+    "pandas>=1.5",
+    "numpy>=1.23",
+    "scipy>=1.9",
+    "pyarrow>=12.0",
+    "duckdb>=0.8",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/MATRIX-Research-Lab/LIFT-PyPI"
+Source = "https://github.com/MATRIX-Research-Lab/LIFT-PyPI"
+Issues = "https://github.com/MATRIX-Research-Lab/LIFT-PyPI/issues"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["lift_dlm*"]
